@@ -67,7 +67,7 @@ export default function Contacto() {
                 href="tel:+5493731000000"
                 className="text-gray-300 hover:text-primary"
               >
-                +54 9 3731 00-0000
+                +54 364 4155220
               </a>
             </div>
 
@@ -84,7 +84,7 @@ export default function Contacto() {
             <div>
               <h3 className="text-xl font-semibold">WhatsApp</h3>
               <a
-                href="https://wa.me/5493731000000?text=Hola%20quiero%20consultar%20por%20carbón"
+                href="https://wa.me/5493644155220?text=Hola%20quiero%20consultar%20por%20carbón"
                 target="_blank"
                 className="text-green-400 hover:underline"
               >
